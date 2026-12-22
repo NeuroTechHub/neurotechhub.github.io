@@ -15,8 +15,6 @@ summary: "Our first online webinar: Thirza Dado & Bouke van Balen on mind-readin
 tags: ["neurotech", "webinar", "BCI", "online"]
 ---
 
-# Mind-Reading Technology
-
 **We’re excited to share our first online event!**  
 Two young researchers unpack the promise and limits of “mind-reading” with brain–computer interfaces and neural decoding.
 

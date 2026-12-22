@@ -1060,3 +1060,52 @@ article table tbody tr:nth-child(even) {
 .event-card[data-classifier-hidden="true"] {
   display: none !important;
 }
+
+/* Featured image (posters, flyers) on single pages */
+.featured-image {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-lg);
+}
+
+/* Watch Recording buttons in YouTube red */
+.btn-youtube,
+.content a.btn-youtube {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background-color: #ff0000;
+  color: #ffffff;
+  padding: 0.9rem 1.75rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-youtube:hover,
+.btn-youtube:focus-visible,
+.content a.btn-youtube:hover,
+.content a.btn-youtube:focus-visible {
+  background-color: #cc0000;
+  color: #ffffff;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.btn-youtube svg {
+  width: 1.35em;
+  height: 1.35em;
+  flex-shrink: 0;
+}
+
+.btn-youtube--small {
+  gap: 0.45rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  font-size: 0.9rem;
+}

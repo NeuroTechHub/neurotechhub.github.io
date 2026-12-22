@@ -15,8 +15,6 @@ summary: "Hunor Bartalis-Szélyes & Pin Kwang Tan on reading and writing neural 
 tags: ["neurotech", "webinar", "BCI", "optogenetics", "online"]
 ---
 
-# All-Optical Bidirectional Neural Interfaces
-
 **Can we read from and write to the brain using only light?**  
 In our second NTH Talks, two young researchers show how optogenetics and optical imaging are turning into bidirectional brain-computer interfaces, with vision restoration as the goal.
 
