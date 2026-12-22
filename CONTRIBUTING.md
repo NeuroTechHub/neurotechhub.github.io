@@ -79,7 +79,7 @@ We will review it and post it when it's ready!
 
 ### Developing locally
 
-1. install [Hugo](https://gohugo.io/installation/) 0.158 or newer
+1. install [Hugo](https://gohugo.io/installation/) 0.169 or newer
 2. fork and clone the repo
 3. cd into the repo and create a new folder: `/content/blog/[your_post_name]`
 4. create an `index.md` and add images to this folder as well

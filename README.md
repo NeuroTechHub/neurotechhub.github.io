@@ -29,7 +29,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for a full content contribution guide.
 
 ### Tech Stack
 
-- **[Hugo](https://gohugo.io/)** - Static site generator (0.158 or newer; CI uses 0.172.4)
+- **[Hugo](https://gohugo.io/)** - Static site generator (0.169 or newer; CI uses 0.172.4)
 - **Page Bundles** - Content + images in organized folders
 - **GitHub Actions** - Automated validation and deployment
 
