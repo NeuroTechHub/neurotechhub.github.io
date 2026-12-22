@@ -38,7 +38,7 @@
             <article class="card post-card"
                      style="display: flex; flex-direction: column;"
                      data-title="{{ .Title | lower }}"
-                     data-summary="{{ .Params.summary | default .Summary | lower }}"
+                     data-summary="{{ .RawSummary | default .Summary | lower }}"
                      data-tags="{{ range .Params.tags }}{{ . | lower }} {{ end }}"
                      data-author="{{ .Params.author | lower }}"
                      data-date="{{ .Date.Format "2006-01-02" }}"
@@ -59,7 +59,7 @@
                     {{ if .ReadingTime }} • {{ .ReadingTime }} min read{{ end }}
                 </div>
                 
-                <p class="card-summary">{{ .Params.summary | default .Summary }}</p>
+                <p class="card-summary">{{ .RawSummary | default .Summary }}</p>
                 
                 {{ if .Params.tags }}
                 <div class="card-tags" style="margin-top: auto;">

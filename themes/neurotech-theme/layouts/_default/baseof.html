@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode | default "en" }}">
+<html lang="{{ .Site.Language.Locale | default "en" }}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     {{ $title := cond .IsHome (printf "%s – %s" .Site.Title .Site.Params.description) (printf "%s | %s" .Title .Site.Title) }}
-    {{ $description := .Description | default .Params.summary | default .Site.Params.description }}
+    {{ $description := .Description | default .RawSummary | default .Site.Params.description }}
     <title>{{ $title }}</title>
     <meta name="description" content="{{ $description }}">
     <link rel="canonical" href="{{ .Permalink }}">

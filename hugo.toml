@@ -1,5 +1,5 @@
 baseURL = 'https://neurotechhub.org/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'NeuroTechHub'
 theme = 'neurotech-theme'
 

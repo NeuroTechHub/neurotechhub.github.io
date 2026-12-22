@@ -8,7 +8,7 @@
     </div>
 
     <div class="learn-grid">
-      {{ range .Site.Data.learn.resources }}
+      {{ range hugo.Data.learn.resources }}
       <a class="learn-card" href="{{ .url | relURL }}">
         {{ with .image }}
         <div class="learn-card-image">

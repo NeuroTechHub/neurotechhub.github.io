@@ -1,7 +1,7 @@
 <article
   class="card event-card"
   data-title="{{ .Title | lower }}"
-  data-summary="{{ .Params.summary | default .Summary | lower }}"
+  data-summary="{{ .RawSummary | default .Summary | lower }}"
   data-speaker="{{ .Params.speaker | lower }}"
   data-tags="{{ range .Params.tags }}{{ . | lower }} {{ end }}"
   data-event-date="{{ .Params.event_date }}"
@@ -51,7 +51,7 @@
     </div>
   </div>
 
-  <p class="card-summary">{{ .Params.summary | default .Summary }}</p>
+  <p class="card-summary">{{ .RawSummary | default .Summary }}</p>
 
   {{ if .Params.registration_link }}
   <a

@@ -3,9 +3,9 @@
     <header style="text-align: center; margin-bottom: 3rem; border-bottom: 1px solid var(--border-color);">
         <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">{{ .Title }}</h1>
         
-        {{ if .Params.summary }}
+        {{ if .RawSummary }}
         <p style="font-size: 1.2rem; color: var(--text-secondary); max-width: 800px; margin: 0 auto 2rem;">
-            {{ .Params.summary }}
+            {{ .RawSummary }}
         </p>
         {{ end }}
         

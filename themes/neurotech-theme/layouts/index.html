@@ -90,7 +90,7 @@
           {{ .Date.Format "January 2, 2006" }} {{ if .Params.author }} • {{
           .Params.author }}{{ end }}
         </div>
-        <p class="card-summary">{{ .Params.summary | default .Summary }}</p>
+        <p class="card-summary">{{ .RawSummary | default .Summary }}</p>
         {{ if .Params.tags }}
         <div class="card-tags">
           {{ range .Params.tags }}

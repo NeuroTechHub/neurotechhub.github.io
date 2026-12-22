@@ -7,7 +7,7 @@
     <h2 class="section-title section-title-about">Our Co-Founders</h2>
 
     <div class="team-grid">
-      {{ range .Site.Data.team.cofounders }}
+      {{ range hugo.Data.team.cofounders }}
       <div class="team-card">
         <div class="team-photo-container">
           {{ if .linkedin }}
@@ -32,7 +32,7 @@
       {{ end }}
     </div>
 
-    {{ with .Site.Data.team.contributors }}
+    {{ with hugo.Data.team.contributors }}
     <!-- Contributors Section -->
     <h2 class="section-title section-title-about">Our Contributors</h2>
 

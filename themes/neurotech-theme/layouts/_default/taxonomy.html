@@ -30,7 +30,7 @@
                     <a href="{{ .RelPermalink }}">{{ .Title }}</a>
                 </h2>
                 
-                <p class="card-summary">{{ .Params.summary | default .Summary }}</p>
+                <p class="card-summary">{{ .RawSummary | default .Summary }}</p>
                 
                 {{ if .Params.tags }}
                 <div class="card-tags">
